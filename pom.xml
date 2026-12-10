@@ -16,7 +16,7 @@
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <junit.version>6.1.3</junit.version>
-        <mockk.version>1.14.12</mockk.version>
+        <mockk.version>1.14.13</mockk.version>
         <testcontainers-keycloak.version>4.4.1</testcontainers-keycloak.version>
         <surefire.version>3.6.1</surefire.version>
     </properties>
